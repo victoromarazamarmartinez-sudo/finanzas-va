@@ -547,7 +547,7 @@ main { max-width:1100px; margin:0 auto; padding:24px 18px; }
 // ─── SUPABASE ─────────────────────────────────────────────────────────────────
 const SUPA_URL = 'https://fyrorzkatpeqzcqbmxrx.supabase.co';
 const SUPA_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImZ5cm9yemthdHBlcXpjcWJteHJ4Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODIzMjcxMTUsImV4cCI6MjA5NzkwMzExNX0.DAGnIA87IORnJ7Awrah8F3-xi7p1mtee6w43HAQ37ds';
-const EDGE_URL = 'https://fyrorzkatpeqzcqbmxrx.supabase.co/functions/v1/sync-notion';
+const EDGE_URL = 'https://finanzas-va.vercel.app/api/sync-notion';
 const sb = supabase.createClient(SUPA_URL, SUPA_KEY);
 
 async function syncToNotion(tx) {
